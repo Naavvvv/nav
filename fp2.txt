@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Temple Home</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background-color: #f8f7f3;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: linear-gradient(to right, #fcb900, #f78f1e);
+      display: flex;
+      align-items: center;
+      padding: 20px 40px;
+      min-height: 180px;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+    .logo-placeholder {
+      width: 120px;
+      height: 120px;
+      background: #fffbe7;
+      border-radius: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #c7a003;
+      font-size: 1.11em;
+      font-weight: bold;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      border: 2px dashed #ffd066;
+      text-align: center;
+    }
+    .banner-placeholder {
+      flex: 1;
+      margin-left: 20px;
+      height: 120px;
+      border-radius: 12px;
+      background: #fff1b3;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #c7a003;
+      font-size: 1.4em;
+      font-weight: 700;
+      border: 2px dashed #ffd066;
+      letter-spacing: 1px;
+      text-align: center;
+    }
+    nav {
+      background-color: #ffebb6;
+      padding: 16px 0;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(252,185,0,0.08);
+    }
+    nav a {
+      text-decoration: none;
+      background: #f78f1e;
+      color: #fffbea;
+      padding: 12px 35px;
+      border-radius: 25px;
+      font-size: 1.05em;
+      margin: 0 15px;
+      box-shadow: 0 1px 4px rgba(245, 162, 19, 0.25);
+      transition: background 0.2s, box-shadow 0.2s;
+      display: inline-block;
+    }
+    nav a:hover {
+      background: #fbad20;
+      box-shadow: 0 3px 10px rgba(245, 162, 19, 0.22);
+    }
+    .container {
+      max-width: 800px;
+      margin: 40px auto;
+      background: #fff9e3;
+      padding: 40px;
+      border-radius: 18px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+      text-align: center;
+    }
+    .container h1 {
+      color: #ff9800;
+      font-size: 2.2em;
+      margin-bottom: 15px;
+    }
+    .container p {
+      color: #806200;
+      font-size: 1.11em;
+      margin-top: 0;
+    }
+    @media (max-width: 700px) {
+      header, .container {
+        flex-direction: column;
+        padding: 16px;
+      }
+      .banner-placeholder {
+        height: 80px;
+        font-size: 1.08em;
+        margin-left: 0;
+        margin-top: 10px;
+      }
+      .logo-placeholder {
+        width: 80px; height: 80px;
+      }
+      .container {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo-placeholder">
+      Add your logo here
+      <br>
+      <span style="font-size:0.85em; font-weight:normal;">(Replace with image)</span>
+    </div>
+    <div class="banner-placeholder">
+      Add your banner here
+      <br>
+      <span style="font-size:0.85em; font-weight:normal;">(Replace with banner image)</span>
+    </div>
+  </header>
+  <nav>
+    <a href="seva-booking.html">Book Seva</a>
+    <a href="upload-receipt.html">Upload Receipt</a>
+    <a href="#">About Us</a>
+    <a href="#">Gallery</a>
+  </nav>
+  <div class="container">
+    <h1>Welcome to [Temple Name]</h1>
+    <p>
+      This is your temple homepage. Replace the logo and banner above with your own images for a unique appearance. Quickly access seva booking or upload a receipt using the navigation buttons.
+    </p>
+  </div>
+</body>
+</html>

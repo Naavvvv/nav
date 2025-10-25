@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SRI SRI SRI THINTHINI MOUNA GURU MUTTALAYA</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background-color: #fff;
+      color: #e65c00;
+    }
+    header {
+      background-color: #ff6600;
+      padding: 20px 30px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      color: white;
+    }
+    .logo-placeholder {
+      width: 100px;
+      height: 100px;
+      background: #ffb366;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+    .banner-placeholder {
+      flex-grow: 1;
+      background: #fff2e6;
+      border-radius: 12px;
+      color: #ff6600;
+      font-weight: 700;
+      font-size: 1.9rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100px;
+      text-align: center;
+      padding: 10px 15px;
+      box-shadow: 0 0 10px #ff660033;
+    }
+
+    nav {
+      background-color: #ffe6cc;
+      padding: 15px 0;
+      text-align: center;
+      box-shadow: inset 0 -2px 6px #ff660033;
+      margin-bottom: 40px;
+    }
+    nav a {
+      text-decoration: none;
+      color: #e65c00;
+      padding: 0.8em 2.4em;
+      border-radius: 25px;
+      transition: 0.3s ease;
+      font-weight: 600;
+      margin: 0 14px;
+      font-size: 1.1em;
+      background-color: transparent;
+      border: 2px solid #e65c00;
+      display: inline-block;
+    }
+    nav a:hover {
+      background-color: #e65c00;
+      color: white;
+      box-shadow: 0 5px 15px #e65c0029;
+    }
+
+    .container {
+      max-width: 450px;
+      margin: auto;
+      padding: 50px 30px;
+      background: #fff2e6;
+      border-radius: 20px;
+      box-shadow: 0 12px 28px #ff660029;
+      color: #bf4d00;
+      text-align: center;
+    }
+    h2 {
+      margin-bottom: 30px;
+      font-weight: 700;
+    }
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 8px;
+      font-size: 1.05rem;
+      text-align: left;
+    }
+    input[type="text"],
+    input[type="file"] {
+      width: 100%;
+      padding: 12px 14px;
+      border: 2px solid #ffa366;
+      border-radius: 15px;
+      font-size: 1rem;
+      margin-bottom: 25px;
+      outline-color: #ff6600;
+      box-sizing: border-box;
+    }
+    input[type="file"] {
+      padding: 6px 14px;
+    }
+    input[type="submit"] {
+      background-color: #e65c00;
+      color: white;
+      border: none;
+      padding: 14px 35px;
+      font-size: 1.15rem;
+      border-radius: 35px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.25s ease-in-out;
+      box-shadow: 0 4px 14px #ff6600aa;
+    }
+    input[type="submit"]:hover {
+      background-color: #ff6600;
+      box-shadow: 0 8px 30px #ff6600cc;
+    }
+
+    @media (max-width: 500px) {
+      nav a {
+        margin: 6px 8px;
+        padding: 10px 20px;
+        font-size: 1rem;
+      }
+
+      .container {
+        padding: 40px 20px;
+        max-width: 90vw;
+      }
+      .banner-placeholder {
+        min-height: 80px;
+        font-size: 1.3rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo-placeholder">
+    <img src="mglogo.png" style="height: 120px;">
+    </div>
+    <div class="banner-placeholder">
+<img src="banner no bg.png" style="height: 120px;">
+    </div>
+  </header>
+  <nav>
+    <a href="fp2.html">Home</a>
+    <a href="bookseva.html">Book Seva</a>
+    <a href="upload-receipt.html" style="background-color:#e65c00;color:#fff; border:none;">
+      Upload Receipt
+    </a>
+  </nav>
+
+  <div class="container">
+    <h2>Upload Physical Receipt</h2>
+    <form method="post" enctype="multipart/form-data" action="#">
+      <label for="phone">Phone Number</label>
+      <input type="text" id="phone" name="phone" placeholder="Enter your phone number" required>
+
+      <label for="receipt">Select Receipt Image</label>
+      <input type="file" id="receipt" name="receipt" accept="image/*" required>
+
+      <input type="submit" value="Upload Receipt" />
+    </form>
+  </div>
+</body>
+</html>
